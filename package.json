@@ -1,0 +1,11 @@
+{
+  "name": "the-two-ways-curriculum",
+  "version": "1.0.0",
+  "description": "the-two-ways-curriculum - Professional web application",
+  "author": "Gaius",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gaius/the-two-ways-curriculum"
+  }
+}
